@@ -35,4 +35,9 @@
 
 ![Monthly GitHub contribution totals for 2026 through December 11](./assets/contribution-history.svg)
 
+### Top Languages & Coding Activity
+
+![Top languages by repository](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=satendra777n&theme=github_dark)
+![Top languages by commit](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=satendra777n&theme=github_dark)
+
 [View all repositories](https://github.com/satendra777n?tab=repositories)
