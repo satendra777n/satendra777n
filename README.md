@@ -1,15 +1,20 @@
-<h1 align="center">Hi, I'm Satendra Negi 👋</h1>
-<p align="center">Web projects · Python practice · Object-oriented programming in Java</p>
+<p align="center">
+  <img src="./assets/profile-banner.svg" width="100%" alt="Satendra Negi · Web projects, Python, and Java">
+</p>
+<p align="center">
+  <a href="https://github.com/satendra777n?tab=followers"><img src="https://img.shields.io/github/followers/satendra777n?style=flat-square&logo=github&label=Followers&color=238636" alt="GitHub followers"></a>
+  <a href="https://github.com/satendra777n/minor-project/stargazers"><img src="https://img.shields.io/github/stars/satendra777n/minor-project?style=flat-square&logo=github&label=Career%20GPS%20stars&color=8250df" alt="Career GPS stars"></a>
+</p>
+
+## Current Project
+
+I'm currently working on [**Career GPS**](https://github.com/satendra777n/minor-project).
 
 ## 🛠️ Tech Stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-9A3412?style=for-the-badge&logo=openjdk&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white)
-
-## Current Project
-
-I'm currently working on [**Career GPS**](https://github.com/satendra777n/minor-project).
 
 ## 🚀 Featured Projects
 

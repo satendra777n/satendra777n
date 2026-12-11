@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 220" width="920" height="220" role="img" aria-labelledby="title desc">
+  <title id="title">Satendra Negi</title>
+  <desc id="desc">Web projects, Python, and Java</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1">
+      <stop stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#173638"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#89c6ba" stroke-opacity=".14"/>
+    </pattern>
+  </defs>
+  <rect width="920" height="220" rx="20" fill="url(#background)"/>
+  <svg x="530" width="390" height="220">
+    <rect width="390" height="220" fill="url(#grid)"/>
+    <path d="M35 168H112L166 114H242L305 51H355M166 114V55H215M242 114V171H322" fill="none" stroke="#59d8ad" stroke-width="2.5"/>
+    <g fill="#8ceaca"><circle cx="112" cy="168" r="5"/><circle cx="166" cy="114" r="6"/><circle cx="242" cy="114" r="6"/><circle cx="305" cy="51" r="5"/></g>
+  </svg>
+  <g font-family="system-ui, sans-serif">
+    <text x="42" y="112" fill="#f0f6fc" font-size="49" font-weight="700">Satendra Negi</text>
+    <text x="45" y="154" fill="#aadbce" font-size="21">Web projects · Python · Java</text>
+  </g>
+</svg>
