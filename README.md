@@ -10,6 +10,8 @@
 
 I'm currently working on [**Career GPS**](https://github.com/satendra777n/minor-project).
 
+![Illustrated Career GPS workflow: select Python Developer, spot the SQL skill gap, and see learning recommendations](./assets/career-gps-demo.gif)
+
 ## 🛠️ Tech Stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -39,12 +41,15 @@ I'm currently working on [**Career GPS**](https://github.com/satendra777n/minor-
 
 ![Satendra Negi’s GitHub contribution calendar](https://ghchart.rshah.org/39d353/satendra777n)
 
-### Contribution Snake
+<details>
+  <summary>Show the animated contribution snake</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/contribution-snake-dark.svg">
   <img src="./assets/contribution-snake.svg" width="100%" alt="Animated snake moving through Satendra Negi’s GitHub contribution grid">
 </picture>
+
+</details>
 
 ### 3D Contribution Graph
 
