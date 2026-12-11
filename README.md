@@ -31,4 +31,8 @@
 
 ![Satendra Negi’s GitHub contribution calendar](https://ghchart.rshah.org/39d353/satendra777n)
 
+### Contribution History
+
+![Monthly GitHub contribution totals for 2026 through December 11](./assets/contribution-history.svg)
+
 [View all repositories](https://github.com/satendra777n?tab=repositories)
