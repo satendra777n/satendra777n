@@ -9,7 +9,7 @@
 
 ## Current Project
 
-I'm currently working on **Career GPS**.
+I'm currently working on [**Career GPS**](https://github.com/satendra777n/minor-project).
 
 ## 🚀 Featured Projects
 
