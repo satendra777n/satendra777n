@@ -10,7 +10,7 @@
 
 I'm currently working on [**Career GPS**](https://github.com/satendra777n/minor-project).
 
-![Illustrated Career GPS workflow: select Python Developer, spot the SQL skill gap, and see learning recommendations](./assets/career-gps-demo.gif)
+![Career GPS screen demo: choose Python Developer, identify SQL as a missing skill, and see personalized learning resources](./assets/career-gps-demo.gif)
 
 ## 🛠️ Tech Stack
 
