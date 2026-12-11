@@ -39,6 +39,13 @@ I'm currently working on [**Career GPS**](https://github.com/satendra777n/minor-
 
 ![Satendra Negi’s GitHub contribution calendar](https://ghchart.rshah.org/39d353/satendra777n)
 
+### Contribution Snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/contribution-snake-dark.svg">
+  <img src="./assets/contribution-snake.svg" width="100%" alt="Animated snake moving through Satendra Negi’s GitHub contribution grid">
+</picture>
+
 ### Contribution History
 
 ![Monthly GitHub contribution totals for 2026 through December 11](./assets/contribution-history.svg)
