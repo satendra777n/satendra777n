@@ -43,4 +43,10 @@
 
 ![GitHub commits by hour of day in UTC](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=satendra777n&theme=github_dark&utcOffset=0)
 
+### 🏆 GitHub Achievements
+
+GitHub displays earned badges in the Achievements section of my profile.
+
+[View my GitHub achievements](https://github.com/satendra777n?tab=achievements)
+
 [View all repositories](https://github.com/satendra777n?tab=repositories)
