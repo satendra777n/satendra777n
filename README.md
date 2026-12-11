@@ -46,6 +46,13 @@ I'm currently working on [**Career GPS**](https://github.com/satendra777n/minor-
   <img src="./assets/contribution-snake.svg" width="100%" alt="Animated snake moving through Satendra Negi’s GitHub contribution grid">
 </picture>
 
+### 3D Contribution Graph
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/contribution-3d-dark.svg">
+  <img src="./assets/contribution-3d.svg" width="100%" alt="3D graph of Satendra Negi’s GitHub contributions">
+</picture>
+
 ### Contribution History
 
 ![Monthly GitHub contribution totals for 2026 through December 11](./assets/contribution-history.svg)
