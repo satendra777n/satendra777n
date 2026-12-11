@@ -7,6 +7,10 @@
 ![Java](https://img.shields.io/badge/Java-9A3412?style=for-the-badge&logo=openjdk&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white)
 
+## Current Project
+
+I'm currently working on **Career GPS**.
+
 ## 🚀 Featured Projects
 
 | Project | What you'll find |
