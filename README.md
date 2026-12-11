@@ -21,7 +21,6 @@
 ![GitHub contribution activity](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=satendra777n&theme=github_dark)
 
 ![GitHub account stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=satendra777n&theme=github_dark)
-![Top languages by commit](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=satendra777n&theme=github_dark)
 
 ### Contribution Streak
 
