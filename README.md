@@ -1,0 +1,26 @@
+<h1 align="center">Hi, I'm Satendra Negi 👋</h1>
+<p align="center">Web projects · Python practice · Object-oriented programming in Java</p>
+
+## 🛠️ Tech Stack
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-9A3412?style=for-the-badge&logo=openjdk&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white)
+
+## 🚀 Featured Projects
+
+| Project | What you'll find |
+| --- | --- |
+| [Portfolio and Student Management System](https://github.com/satendra777n/Portfolio-and-Student-management-system) | A portfolio and student management web project. |
+| [Bookstore](https://github.com/satendra777n/bookstores) | A bookstore web project. |
+| [Python Lab Exercises](https://github.com/satendra777n/Labsheet-6) | Python exercises from Labsheet 6. |
+| [Java OOP Lab Exercises](https://github.com/satendra777n/oop_labsheet01) | Java exercises for object-oriented programming. |
+
+## 📊 GitHub Stats
+
+![GitHub contribution activity](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=satendra777n&theme=github_dark)
+
+![GitHub account stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=satendra777n&theme=github_dark)
+![Top languages by commit](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=satendra777n&theme=github_dark)
+
+[View all repositories](https://github.com/satendra777n?tab=repositories)
